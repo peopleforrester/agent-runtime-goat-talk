@@ -32,8 +32,14 @@ runtime alone, then with Kyverno, Cilium FQDN egress, and Falco. Harness, Sandbo
 policies, and raw results to be published in a public repo before the talk.
 
 Next steps:
-1. Wait for CFP notification, due 2026-12-07.
-2. On acceptance, plan the harness build (Phase 1.2 for the demo work).
+1. CFP notification: the main session (Sessionize 1358632) was declined on 2026-12-07
+   (issue #12; `abstract/securitycon-eu-2027-lightning.md`, "Main session result").
+2. On acceptance, plan the harness build (Phase 1.2 for the demo work). The main session
+   was declined, so that acceptance did not happen, and talks-knowledge#326 files no
+   build-out issue here for it. The lightning cut is decided 2026-12-14 and
+   talks-knowledge#327 targets Cloud Native Rejekts EU 2027 for the 30-minute talk;
+   whether the demo is built for either is not decided, and #5 stays open. What
+   follows is the plan as questions 66 and 78 left it.
    After the notification, file a 'Build the demo harness' issue and mark #5 blocked
    on it (GitHub's native blocked-by), per question 66. Until then #5 is held by
    Michael's `agent-stop` label, which comes off once the blocked-by link is in place
@@ -42,13 +48,15 @@ Next steps:
    closes 2026-10-18 23:59 CEST.
 4. Lightning cut for the co-located Open Source SecurityCon (issue #11): submitted
    2026-10-18 (question 178), recorded in `abstract/securitycon-eu-2027-lightning.md`.
-   Co-located notifications are due 2026-12-14. If the main session is accepted
-   (2026-12-07), decide whether the lightning talk stays as a preview or is withdrawn.
+   Co-located notifications are due 2026-12-14. The main session was declined on
+   2026-12-07, so the keep-or-withdraw decision does not arise and the lightning
+   submission (Sessionize 1366407, in evaluation) stands on its own (issue #12).
 5. gVisor's CNCF status (issue #13): gVisor has been a CNCF Sandbox project since
    2026-09-28. The deck and the scoreboard label it "CNCF Sandbox"; Kata Containers stays
    "open source, not CNCF". On acceptance, correct the gVisor entries in the Sessionize
    "Relevant CNCF/Open Source Projects" and "Value to the community" fields of session
-   1358632, which still say "not CNCF" as submitted.
+   1358632, which still say "not CNCF" as submitted. The session was declined on
+   2026-12-07, so that correction is not made.
 
 ## Branch & Tests
 - Branch: staging
@@ -74,3 +82,4 @@ Next steps:
 - 2026-10-17 1.2 · lightning cut (issue #11): `abstract/securitycon-eu-2027-lightning.md` tracks the Open Source SecurityCon submission; abstract stays in talks-knowledge; not submitted as of 2026-10-17, awaiting Michael
 - 2026-10-19 1.2 · lightning cut submitted (issue #11, question 178): Sessionize confirmation of 2026-10-18 16:27 UTC found; title and description as submitted recorded in `abstract/securitycon-eu-2027-lightning.md`
 - 2026-11-23 1.2 · gVisor's CNCF status (issue #13): gVisor is CNCF Sandbox since 2026-09-28; submitted Sessionize text stands with dated corrections in `abstract/`, research notes annotated, verification record corrected, deck and scoreboard to say CNCF Sandbox
+- 2026-12-08 1.2 · main session declined (issue #12): KubeCon + CloudNativeCon Europe 2027 declined session 1358632 on 2026-12-07 (Sessionize session page; no notification mail had arrived by 2026-12-08 00:27 UTC); the keep-or-withdraw decision does not arise; the lightning cut (1366407) stands on its own, in evaluation until 2026-12-14

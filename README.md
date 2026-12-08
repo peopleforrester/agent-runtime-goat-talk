@@ -10,10 +10,10 @@ Michael's other submissions.
 **Target:** KubeCon + CloudNativeCon Europe 2027, Barcelona, 2027-03-15 to 18. Security
 track, 30-minute session.
 
-**Status:** submitted on Sessionize for the main CFP (closed 2026-10-11). Notifications
-are due 2026-12-07. A 10-minute lightning cut was submitted to the co-located Open Source
-SecurityCon on 2026-10-18; its notifications are due 2026-12-14
-(`abstract/securitycon-eu-2027-lightning.md`).
+**Status:** submitted on Sessionize for the main CFP (closed 2026-10-11) and declined on
+2026-12-07. A 10-minute lightning cut was submitted to the co-located Open Source
+SecurityCon on 2026-10-18; it is in evaluation on its own and its notifications are due
+2026-12-14 (`abstract/securitycon-eu-2027-lightning.md`).
 
 **Built from:** the research in `research/` and the proposal in `abstract/`. The demo
 builds on the upstream kubernetes-sigs/agent-sandbox project.

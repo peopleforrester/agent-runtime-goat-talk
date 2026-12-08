@@ -268,3 +268,42 @@ may not be allowed or seen.
 **Why:** they are dated snapshots; a dated correction keeps what was believed then and
 states the current fact next to it.
 
+## 2026-12-08 · 1.2 · Main session declined 2026-12-07; the keep-or-withdraw decision does not arise and the lightning cut stands on its own (issue #12)
+
+Issue #12 waited on the main-CFP notification to settle one thing: if the main session
+was accepted, Michael would choose between keeping the Open Source SecurityCon lightning
+talk as a preview and withdrawing it.
+
+Result: not accepted. KubeCon + CloudNativeCon Europe 2027 declined "Clearing the Runtime
+Confusion: Which Agent Runtime Is the GOAT?" (Sessionize 1358632) on 2026-12-07. Its
+session page on Michael's Sessionize account reads "Sorry, your session submission has
+been declined." It was declined outright; the page says nothing of a waitlist.
+
+Where it was read: the notice is the session page of the KubeCon + CloudNativeCon Europe
+2027 event on Sessionize. conference-management#206 (its commit `a2f283b`) read it first,
+in Michael's signed-in Chrome on 2026-12-07 at 2:50 pm ET (19:50 UTC); the page still read
+In Evaluation at 12:47 pm ET that day. talks-knowledge recorded the decline under
+talks-knowledge#326 (`c1cbf44`) and reported it on issue #12. Run 49176 on issue #12 read
+the page again on 2026-12-08 at 00:27 UTC (2026-12-07, 7:27 pm ET), with the same text.
+
+No notification mail had arrived by that second read, so no mail sender or date is
+recorded. michaelrishiforrester@gmail.com, searched across all folders at 00:27 UTC, holds
+nothing from KubeCon + CloudNativeCon Europe 2027 (via Sessionize)
+<kubecon-cloudnativecon-europe-2027@events.sessionize.com> later than its submission
+receipts of 2026-10-11. A notification mail would come from that address.
+
+**Decision:** the keep-or-withdraw decision does not arise, because it was open only on an
+acceptance and there is no main session for the lightning talk to preview. Nothing was
+asked of Michael. The lightning submission (Sessionize 1366407) stands on its own: its
+page read "Your submission is in evaluation." on 2026-12-08 at 00:27 UTC, and co-located
+notifications are due 2026-12-14. This closes the open decision named in the 2026-10-17
+and 2026-10-19 entries above.
+
+What it changes: `abstract/securitycon-eu-2027-lightning.md` carries the result under
+"Main session result" and "Keep or withdraw", replacing its "Next decision" section.
+`README.md` and `PROJECT_STATE.md` say the main session was declined. The abstract files
+for session 1358632 are left as submitted. Under talks-knowledge's acceptance plan a
+decline means no build-out issue is filed here for the main session, and the gVisor
+correction that the 2026-11-23 entry planned for session 1358632 on acceptance is not
+made.
+

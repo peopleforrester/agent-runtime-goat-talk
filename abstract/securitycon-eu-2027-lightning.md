@@ -42,11 +42,33 @@ text Michael entered from (674 characters). The confirmation mail carries only t
 and this repo's runs cannot open the Sessionize dashboard, so the description has not been
 checked against the dashboard. The CFP is closed, so the submitted text no longer changes.
 
-## Next decision
+## Main session result
 
-Main session notifications are due 2026-12-07, a week before the co-located ones
-(2026-12-14). If the main session is accepted, decide whether the lightning talk stays on
-as a preview of it or is withdrawn.
+Not accepted. KubeCon + CloudNativeCon Europe 2027 declined the main session, "Clearing
+the Runtime Confusion: Which Agent Runtime Is the GOAT?" (Sessionize 1358632), on
+2026-12-07, the day main-CFP notifications were due. Its session page on Michael's
+Sessionize account reads "Sorry, your session submission has been declined." It was
+declined outright; the page says nothing of a waitlist.
+
+Where the result was read: the notice is the session page of the KubeCon + CloudNativeCon
+Europe 2027 event on Sessionize. conference-management#206 (its commit `a2f283b`) read it
+first, in Michael's signed-in Chrome on 2026-12-07 at 2:50 pm ET (19:50 UTC); at 12:47 pm
+ET the same day the page still read In Evaluation. The run on issue #12 read the page
+again on 2026-12-08 at 00:27 UTC (2026-12-07, 7:27 pm ET) and it read the same.
+
+No notification mail had arrived by that second read, so there is no mail sender or date
+to give. A search of michaelrishiforrester@gmail.com across all folders at 00:27 UTC
+shows nothing from KubeCon + CloudNativeCon Europe 2027 (via Sessionize)
+<kubecon-cloudnativecon-europe-2027@events.sessionize.com> later than its submission
+receipts of 2026-10-11. A notification mail would come from that address.
+
+## Keep or withdraw
+
+The decision does not arise. Keeping the lightning talk as a preview or withdrawing it was
+a choice to make only if the main session was accepted, and it was declined, so there is
+no main session for the lightning talk to preview. The lightning submission (Sessionize
+1366407) stands on its own. Its page read "Your submission is in evaluation." on
+2026-12-08 at 00:27 UTC, and co-located notifications are due 2026-12-14.
 
 ## Speaker profile
 
