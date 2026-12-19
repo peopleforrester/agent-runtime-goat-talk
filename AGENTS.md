@@ -1,7 +1,8 @@
 # talk-agent-runtime-goat
 
 Working repo for the talk "Clearing the Runtime Confusion: Which Agent Runtime Is the
-GOAT?" by Michael Forrester, submitted to KubeCon + CloudNativeCon EU 2027, Barcelona.
+GOAT?" by Michael Forrester. Its 10-minute lightning version was accepted for Open Source
+SecurityCon, co-located with KubeCon + CloudNativeCon EU 2027, Barcelona (2027-03-15).
 `README.md` states what the talk argues and its status.
 
 Test command: `python3 -B -m unittest discover -s tests`

@@ -307,3 +307,15 @@ decline means no build-out issue is filed here for the main session, and the gVi
 correction that the 2026-11-23 entry planned for session 1358632 on acceptance is not
 made.
 
+## 2026-12-19 · 1.2 · Lightning talk accepted; build plan drafted as PRD 16
+
+Open Source SecurityCon accepted Sessionize 1366407 on 2026-12-14 (talks-knowledge#394).
+Michael confirmed the acceptance and asked for the setup on 2026-12-19. The public
+co-located schedule lists the talk for 2027-03-15, 17:45 to 17:55, room D2, so recording it
+in this public repo no longer breaks the embargo.
+
+Filed #16 (parent) and #17 to #23. #19 is the "Build the demo harness" issue question 66
+asked for, and #5 is now blocked by it through GitHub's native link. The published lightning
+abstract sets the scope, so the two Kata hypervisors and the CVE set from the declined
+30-minute abstract are out of the draft plan. The plan is not approved; only #17, which is
+research, carries `agent-task`.

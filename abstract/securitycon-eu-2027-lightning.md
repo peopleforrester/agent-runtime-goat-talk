@@ -1,8 +1,8 @@
 # Open Source SecurityCon EU 2027 (co-located), Barcelona: lightning cut of Clearing the Runtime Confusion
 
-Status: submitted on Sessionize 2026-10-18, before the co-located CFP closed (2026-10-18
-23:59 CEST). Co-located reviews begin 2026-10-22; speaker notifications are due Monday
-2026-12-14. Issue #11 tracks it.
+Status: accepted 2026-12-14 (Sessionize 1366407; talks-knowledge#394). Monday 2027-03-15,
+17:45 to 17:55, room D2, on the public co-located schedule read 2026-12-19. Final slides
+are due on Sessionize as a 16:9 PDF by 2027-03-10. Issue #16 tracks the build.
 
 Submitted: yes, 2026-10-18 16:27 UTC (18:27 CEST). Evidence: the Sessionize "We have
 received your submission" mail from CNCF-Hosted Co-located Events Europe 2027
@@ -67,8 +67,7 @@ receipts of 2026-10-11. A notification mail would come from that address.
 The decision does not arise. Keeping the lightning talk as a preview or withdrawing it was
 a choice to make only if the main session was accepted, and it was declined, so there is
 no main session for the lightning talk to preview. The lightning submission (Sessionize
-1366407) stands on its own. Its page read "Your submission is in evaluation." on
-2026-12-08 at 00:27 UTC, and co-located notifications are due 2026-12-14.
+1366407) stands on its own, and it was accepted on 2026-12-14.
 
 ## Speaker profile
 
@@ -83,7 +82,7 @@ is the older KodeKloud version; use the profile bio.
 The lightning cut's "Open Source Projects Used" field, as entered on 2026-10-18, lists
 gVisor under "Open source, not CNCF". CNCF accepted gVisor as a Sandbox project on
 2026-09-28 (cncf.io/sandbox-projects/, read 2026-11-23). The field stays as submitted
-while the talk is In Evaluation; the dated correction is in talks-knowledge, under talk 5
+until it is edited on Sessionize; the dated correction is in talks-knowledge, under talk 5
 of `abstracts/kubecon-eu-2027-colocated/sessionize-fields.md` (talks-knowledge#252). The
 title and description above do not mention CNCF status. On the stage and on the
 scoreboard, gVisor is a CNCF Sandbox project and Kata Containers is not a CNCF project.

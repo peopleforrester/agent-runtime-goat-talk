@@ -7,24 +7,24 @@ Michael's other submissions.
 
 **Speaker:** Michael Forrester, solo. No co-speakers listed.
 
-**Target:** KubeCon + CloudNativeCon Europe 2027, Barcelona, 2027-03-15 to 18. Security
-track, 30-minute session.
+**Target:** Open Source SecurityCon, co-located with KubeCon + CloudNativeCon Europe 2027,
+Barcelona. 10-minute lightning talk, Monday 2027-03-15, 17:45 to 17:55, room D2.
 
-**Status:** submitted on Sessionize for the main CFP (closed 2026-10-11) and declined on
-2026-12-07. A 10-minute lightning cut was submitted to the co-located Open Source
-SecurityCon on 2026-10-18; it is in evaluation on its own and its notifications are due
-2026-12-14 (`abstract/securitycon-eu-2027-lightning.md`).
+**Status:** accepted 2026-12-14 as "Which Agent Runtime Is the GOAT? Coding-Agent Escapes
+against runc, gVisor and Kata in Ten Minutes" (`abstract/securitycon-eu-2027-lightning.md`).
+The 30-minute session for the main conference was declined on 2026-12-07. The harness,
+results and deck are not built yet; the plan is `prds/16-securitycon-lightning-talk.md`.
 
 **Built from:** the research in `research/` and the proposal in `abstract/`. The demo
 builds on the upstream kubernetes-sigs/agent-sandbox project.
 
-**Working thesis:** a runtime bake-off. Claude Code runs in kubernetes-sigs/agent-sandbox
-on runc, gVisor, and Kata microVMs (QEMU and Firecracker). Each runtime faces the public
-2026 coding-agent escapes, which went around the isolation boundary through config
-files, symlinks, Docker sockets, allowlisted commands, and DNS, plus patched kernel and
-runtime CVEs that go through it. A scoreboard marks each attack stopped, detected, or
-missed, first with the runtime alone and then with Kyverno, Cilium, and Falco added. The
-title is ironic: no single runtime or layer stops everything.
+**Working thesis:** a runtime bake-off. A coding agent runs in kubernetes-sigs/agent-sandbox
+on runc, gVisor, and Kata microVMs. Each runtime faces the public 2026 coding-agent
+escapes, which went around the isolation boundary through config files, symlinks, Docker
+sockets, allowlisted commands, and DNS. A scoreboard marks each attack stopped, detected,
+or missed, first with the runtime alone and then with Kyverno, Cilium, and Falco added. The
+title is ironic: the talk expects no single runtime or layer to stop everything, and the
+results will test that.
 
 Sibling talks, kept separate in scope:
 
