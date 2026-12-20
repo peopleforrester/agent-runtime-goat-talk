@@ -12,8 +12,8 @@ Barcelona. 10-minute lightning talk, Monday 2027-03-15, 17:45 to 17:55, room D2.
 
 **Status:** accepted 2026-12-14 as "Which Agent Runtime Is the GOAT? Coding-Agent Escapes
 against runc, gVisor and Kata in Ten Minutes" (`abstract/securitycon-eu-2027-lightning.md`).
-The 30-minute session for the main conference was declined on 2026-12-07. The harness,
-results and deck are not built yet; the plan is `prds/16-securitycon-lightning-talk.md`.
+The 30-minute session for the main conference was declined on 2026-12-07. The lab
+harness runs; the escape replays, results and deck are not built yet. The plan is `prds/16-securitycon-lightning-talk.md`.
 
 **Built from:** the research in `research/` and the proposal in `abstract/`. The demo
 builds on the upstream kubernetes-sigs/agent-sandbox project.
@@ -66,6 +66,10 @@ conference-knowledge is authoritative for these. This table is a snapshot.
 | `abstract/kubecon-eu-2027-session.md` | Session proposal: title, abstract, benefits, projects, committee notes, unsubmitted source table (submitted as draft v6) |
 | `abstract/sessionize-fields.md` | The same proposal in Sessionize form field order |
 | `abstract/securitycon-eu-2027-lightning.md` | Lightning cut for the co-located Open Source SecurityCon: submitted 2026-10-18, with the title and description as submitted and a pointer to its abstract in talks-knowledge |
+| `harness/README.md` | The lab: agent-sandbox on runc, gVisor and Kata, with its requirements and commands |
+| `research/2026-12-20-versions-and-compatibility.md` | Pinned versions, what works together, and the lab settings that differ from defaults |
+| `tests/e2e/test_lab.py` | Builds the lab, proves each runtime and tears it down; needs KVM |
+| `LICENSE` | Apache-2.0 |
 | `AGENTS.md` | Repo rules for coding agents, test command, where things live |
 | `CLAUDE.md` | Symlink to `AGENTS.md`, so Claude Code loads the same rules |
 | `tests/test_abstract.py` | Checks title agreement, the Sessionize description limit, this table, the talks-knowledge pointers, the lightning cut's submission line and stated lengths, and the `CLAUDE.md` symlink |

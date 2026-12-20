@@ -326,3 +326,13 @@ research, carries `agent-task`.
 of PRD 16 and listed four choices with a recommendation for each. Read as approval of the
 plan with all four recommendations: a sixth row for one patched boundary-crossing CVE, the
 lab on Tanjiro, Apache-2.0, and a recording on stage. sha256:2e451c940530 of the approved file.
+
+## 2026-12-20T02:02:06Z · 2.3 · Lab settings that differ from defaults; research split
+
+- Kubernetes 1.36.4, gVisor on the KVM platform, Kata on its Go shim and agent-sandbox's
+  managed NetworkPolicy off. Causes and measurements are in
+  `research/2026-12-20-versions-and-compatibility.md`. Revisit the Kata shim when the node
+  has a system D-Bus, and the gVisor platform when the lab runs outside WSL2.
+- #19 was built before the escape and CVE parts of #17 were finished. The harness needed only
+  the version part. The escape refresh was started and stopped by the AI tool's
+  cybersecurity safeguards, so it has no findings, and #18, #20 and #21 wait on it.

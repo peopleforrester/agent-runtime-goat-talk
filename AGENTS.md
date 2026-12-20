@@ -7,9 +7,10 @@ SecurityCon, co-located with KubeCon + CloudNativeCon EU 2027, Barcelona (2027-0
 
 Test command: `python3 -B -m unittest discover -s tests`
 
-No E2E command yet: the repo has no end-to-end or integration tests, only the file checks
-above. The demo harness, which will run the attacks against a real cluster, is the first
-thing that will need one; declare its heavy-gate command here when it lands.
+E2E command: `python3 -B -m unittest discover -s tests/e2e`
+
+It builds the lab in `harness/`, checks all three runtimes and tears the lab down. It needs
+a Linux host with `/dev/kvm` and rootful Podman: run it on Tanjiro, not netcup.
 
 ## Rules
 

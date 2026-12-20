@@ -110,9 +110,13 @@ up() {
     step "Installing gVisor $GVISOR_VERSION"
     install_gvisor
     step "Installing Kata $KATA_VERSION (QEMU, Go shim)"
+    # Kata backs guest memory with /dev/shm, which is 63 MB in a kind node; QEMU dies there.
+    engine exec "$NODE" mount -o remount,size=8g /dev/shm  # tmp-ok: resizes a mount inside the kind node, writes no file
+    # No --wait: the install is a post-install hook, which Helm waits for anyway, and --wait
+    # idles for 15 minutes before starting it.
     helm upgrade --install kata-deploy "$WORK/kata-deploy.tgz" -n kube-system \
         --set shims.disableAll=true --set shims.qemu.enabled=true \
-        --set defaultShim.amd64=qemu --wait --timeout 15m >/dev/null
+        --set defaultShim.amd64=qemu --timeout 15m >/dev/null
     step "Installing agent-sandbox $AGENT_SANDBOX_VERSION"
     kubectl apply --server-side -f "$WORK/agent-sandbox.yaml" >/dev/null
     kubectl -n agent-sandbox-system rollout status deploy/agent-sandbox-controller --timeout=180s

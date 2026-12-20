@@ -1,15 +1,15 @@
 # Project State: talk-agent-runtime-goat
 
-Phase: 1.3 Approve
+Phase: 2.3 Verify
 Approved: 2026-12-20T00:12:52Z by Michael (sha256:2e451c940530)
 
 ## Lifecycle
 - [x] 1.1 Research
 - [x] 1.2 Plan
-- [x] 1.3 Approve  ← you are here
-- [ ] 2.1 Test
-- [ ] 2.2 Implement
-- [ ] 2.3 Verify
+- [x] 1.3 Approve
+- [x] 2.1 Test
+- [x] 2.2 Implement
+- [x] 2.3 Verify  ← you are here (#19 only)
 - [ ] 3.1 Stage
 - [ ] 3.2 Confirm CI
 - [ ] 3.3 Promote
@@ -24,14 +24,15 @@ SecurityCon, Barcelona, Monday 2027-03-15, 17:45 to 17:55, room D2 (Sessionize 1
 
 The 30-minute main session (Sessionize 1358632) was declined on 2026-12-07.
 
-- [ ] #17 Refresh escapes, CVEs, versions and overlapping talks (in progress)
+- [ ] #17 Versions, compatibility and CNCF status done 2026-12-20. Open: escape catalog, new
+  runtime CVEs, the two overlapping talks
 - [ ] #18 Threat model and scoring
-- [ ] #19 Harness on runc, gVisor and Kata (after #17)
+- [x] #19 Harness on runc, gVisor and Kata
 - [ ] #20 Escapes on each runtime alone (after #18, #19)
 - [ ] #21 Policy layer and rerun (after #20)
-- [ ] #22 License, quickstart, clean-machine rerun (after #21)
+- [ ] #22 License and lab quickstart done; clean-machine rerun open (after #21)
 - [ ] #23 Deck, recorded backup, PDF by 2027-03-10 (after #21)
-- [ ] #5 Declare the E2E command (blocked by #19)
+- [x] #5 Declare the E2E command
 
 ## Branch & Tests
 - Branch: staging
@@ -60,3 +61,4 @@ The 30-minute main session (Sessionize 1358632) was declined on 2026-12-07.
 - 2026-12-08 1.2 · main session declined (issue #12): KubeCon + CloudNativeCon Europe 2027 declined session 1358632 on 2026-12-07 (Sessionize session page; no notification mail had arrived by 2026-12-08 00:27 UTC); the keep-or-withdraw decision does not arise; the lightning cut (1366407) stands on its own, in evaluation until 2026-12-14
 - 2026-12-19 1.2 · lightning talk accepted; PRD 16 drafted and issues #16 to #23 filed
 - 2026-12-20 1.2 → 1.3 · PRD 16 approved with the four recommended answers
+- 2026-12-20 2.1 → 2.3 · #19: lab harness passes its end-to-end test on Tanjiro, 12 of 12 checks

@@ -44,6 +44,9 @@ Kyverno's and Falco's supported Kubernetes versions have not been checked.
   systrap fails with "failed to install seccomp notify rules: device or resource busy",
   and `runsc --platform=kvm` works on the same node. The result slide should name the
   platform. Measured 2026-12-20.
+- **Kata needs more shared memory than a kind node has.** It backs guest memory with
+  `/dev/shm`, which is 63 MB there, and QEMU exits. The lab remounts it at 8 GB. Measured
+  2026-12-20.
 - **The lab network matches the uplink MTU.** With a 1400-byte WSL2 uplink and Podman's
   1500-byte bridge, IPv4 image pulls stalled in the TLS handshake. Measured 2026-12-20.
 - **gVisor ships as a tarball** with a `gvisor-bin/` directory that `runsc` needs beside it.
