@@ -1,0 +1,8 @@
+# ABOUTME: One-node kind cluster for the runtime comparison; Cilium replaces the default CNI.
+# ABOUTME: /dev/kvm and the vhost devices reach the node because kind nodes run privileged.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+  - role: control-plane
+networking:
+  disableDefaultCNI: true

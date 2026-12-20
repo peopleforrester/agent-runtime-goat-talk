@@ -1,0 +1,4 @@
+# ABOUTME: runsc settings for the lab. The KVM platform replaces the default, systrap, which
+# ABOUTME: needs a seccomp notify listener and fails with EBUSY under WSL2.
+[runsc_config]
+  platform = "kvm"
