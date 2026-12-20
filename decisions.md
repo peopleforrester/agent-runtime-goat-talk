@@ -319,3 +319,10 @@ asked for, and #5 is now blocked by it through GitHub's native link. The publish
 abstract sets the scope, so the two Kata hypervisors and the CVE set from the declined
 30-minute abstract are out of the draft plan. The plan is not approved; only #17, which is
 research, carries `agent-task`.
+
+## 2026-12-20T00:12:52Z · 1.3 · PRD 16 approved
+
+**Approved-by:** Michael, replying "Yeah finish all that" to a message that asked for approval
+of PRD 16 and listed four choices with a recommendation for each. Read as approval of the
+plan with all four recommendations: a sixth row for one patched boundary-crossing CVE, the
+lab on Tanjiro, Apache-2.0, and a recording on stage. sha256:2e451c940530 of the approved file.

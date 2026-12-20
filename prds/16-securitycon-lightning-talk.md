@@ -1,6 +1,6 @@
 # PRD 16: Deliver the 10-minute Open Source SecurityCon talk
 
-Status: draft, not approved. Issue: #16.
+Status: approved by Michael, 2026-12-20. Issue: #16.
 
 Talk: "Which Agent Runtime Is the GOAT? Coding-Agent Escapes against runc, gVisor and Kata
 in Ten Minutes", Sessionize 1366407. Monday 2027-03-15, 17:45 to 17:55, room D2,
@@ -53,11 +53,13 @@ Target dates are proposals. The dates in bold are set by the event.
 | | Slides on Sessionize, 16:9 PDF | **2027-03-10** |
 | | Talk | **2027-03-15** |
 
-## Open questions
+## Answers
 
-1. [Answer]: Add one patched boundary-crossing CVE as a sixth row? Recommended: yes.
-2. [Answer]: Where does the lab run? Kata needs KVM. Tanjiro and Megumi have `/dev/kvm`
-   under WSL2; netcup does not (checked 2026-12-19). Recommended: Tanjiro.
-3. [Answer]: Which license? Recommended: Apache-2.0, the license agent-sandbox uses.
-4. [Answer]: Live demo or recording on stage? Recommended: recording, with the harness
-   public for anyone who wants to run it.
+Michael approved the plan with the four recommended answers on 2026-12-20.
+
+1. [Answer]: Add one patched boundary-crossing CVE as a sixth row. Yes. This adds 6 cells,
+   36 in total.
+2. [Answer]: The lab runs on Tanjiro, which has `/dev/kvm` under WSL2. netcup does not.
+3. [Answer]: The license is Apache-2.0, the license agent-sandbox uses.
+4. [Answer]: The stage demo is a recording, with the harness public for anyone who wants to
+   run it.
